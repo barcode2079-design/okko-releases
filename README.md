@@ -1,2 +1,4 @@
-# okko-releases
-Okko browser: APK releases only (no source code)
+# Okko — сборки
+
+Здесь только готовые APK браузера Okko (раздел Releases). Исходного кода тут нет.
+Приложение само проверяет этот репозиторий и предлагает обновиться.
